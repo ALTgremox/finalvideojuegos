@@ -131,7 +131,11 @@ GameObject:
   - component: {fileID: 70836914}
   - component: {fileID: 70836913}
   - component: {fileID: 70836912}
+<<<<<<< HEAD
   m_Layer: 8
+=======
+  m_Layer: 0
+>>>>>>> f7094a85c65f309b81fc1684218d455c880d132c
   m_Name: Frente der
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -243,7 +247,11 @@ GameObject:
   - component: {fileID: 398738900}
   - component: {fileID: 398738899}
   - component: {fileID: 398738898}
+<<<<<<< HEAD
   m_Layer: 8
+=======
+  m_Layer: 0
+>>>>>>> f7094a85c65f309b81fc1684218d455c880d132c
   m_Name: Dintel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -537,7 +545,11 @@ GameObject:
   - component: {fileID: 495469652}
   - component: {fileID: 495469651}
   - component: {fileID: 495469650}
+<<<<<<< HEAD
   m_Layer: 8
+=======
+  m_Layer: 0
+>>>>>>> f7094a85c65f309b81fc1684218d455c880d132c
   m_Name: Techo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -646,7 +658,11 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 498345149}
+<<<<<<< HEAD
   m_Layer: 8
+=======
+  m_Layer: 0
+>>>>>>> f7094a85c65f309b81fc1684218d455c880d132c
   m_Name: "=== P3 \xB7 Reverb y Mixer ==="
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1011,7 +1027,11 @@ GameObject:
   - component: {fileID: 676821240}
   - component: {fileID: 676821239}
   - component: {fileID: 676821238}
+<<<<<<< HEAD
   m_Layer: 8
+=======
+  m_Layer: 0
+>>>>>>> f7094a85c65f309b81fc1684218d455c880d132c
   m_Name: Fondo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1120,7 +1140,11 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 756312461}
+<<<<<<< HEAD
   m_Layer: 8
+=======
+  m_Layer: 0
+>>>>>>> f7094a85c65f309b81fc1684218d455c880d132c
   m_Name: P3_Cueva
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1257,9 +1281,13 @@ GameObject:
   m_Component:
   - component: {fileID: 876807349}
   - component: {fileID: 876807348}
+<<<<<<< HEAD
   - component: {fileID: 876807351}
   - component: {fileID: 876807350}
   m_Layer: 8
+=======
+  m_Layer: 0
+>>>>>>> f7094a85c65f309b81fc1684218d455c880d132c
   m_Name: P3_Goteo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1378,6 +1406,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 498345149}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+<<<<<<< HEAD
 --- !u!114 &876807350
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1419,6 +1448,8 @@ AudioLowPassFilter:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+=======
+>>>>>>> f7094a85c65f309b81fc1684218d455c880d132c
 --- !u!1 &1050096642
 GameObject:
   m_ObjectHideFlags: 0
@@ -1655,7 +1686,11 @@ GameObject:
   m_Component:
   - component: {fileID: 1053424065}
   - component: {fileID: 1053424066}
+<<<<<<< HEAD
   m_Layer: 8
+=======
+  m_Layer: 0
+>>>>>>> f7094a85c65f309b81fc1684218d455c880d132c
   m_Name: Luz cueva
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1752,7 +1787,11 @@ GameObject:
   m_Component:
   - component: {fileID: 1132555893}
   - component: {fileID: 1132555894}
+<<<<<<< HEAD
   m_Layer: 8
+=======
+  m_Layer: 0
+>>>>>>> f7094a85c65f309b81fc1684218d455c880d132c
   m_Name: P3_Viento exterior (2D)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1881,7 +1920,11 @@ GameObject:
   m_Component:
   - component: {fileID: 1482567511}
   - component: {fileID: 1482567512}
+<<<<<<< HEAD
   m_Layer: 8
+=======
+  m_Layer: 0
+>>>>>>> f7094a85c65f309b81fc1684218d455c880d132c
   m_Name: P3_Musica (2D)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2010,7 +2053,11 @@ GameObject:
   m_Component:
   - component: {fileID: 1522084557}
   - component: {fileID: 1522084558}
+<<<<<<< HEAD
   m_Layer: 8
+=======
+  m_Layer: 0
+>>>>>>> f7094a85c65f309b81fc1684218d455c880d132c
   m_Name: P3_ZonaSnapshot_Cueva
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2476,7 +2523,11 @@ GameObject:
   - component: {fileID: 1807340230}
   - component: {fileID: 1807340229}
   - component: {fileID: 1807340228}
+<<<<<<< HEAD
   m_Layer: 8
+=======
+  m_Layer: 0
+>>>>>>> f7094a85c65f309b81fc1684218d455c880d132c
   m_Name: Pared derecha
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2588,7 +2639,11 @@ GameObject:
   - component: {fileID: 1828628474}
   - component: {fileID: 1828628473}
   - component: {fileID: 1828628472}
+<<<<<<< HEAD
   m_Layer: 8
+=======
+  m_Layer: 0
+>>>>>>> f7094a85c65f309b81fc1684218d455c880d132c
   m_Name: Frente izq
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2812,7 +2867,11 @@ GameObject:
   - component: {fileID: 1918962008}
   - component: {fileID: 1918962007}
   - component: {fileID: 1918962006}
+<<<<<<< HEAD
   m_Layer: 8
+=======
+  m_Layer: 0
+>>>>>>> f7094a85c65f309b81fc1684218d455c880d132c
   m_Name: Pared izquierda
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2922,7 +2981,11 @@ GameObject:
   m_Component:
   - component: {fileID: 1987300277}
   - component: {fileID: 1987300278}
+<<<<<<< HEAD
   m_Layer: 8
+=======
+  m_Layer: 0
+>>>>>>> f7094a85c65f309b81fc1684218d455c880d132c
   m_Name: P3_ReverbZone_Cueva
   m_TagString: Untagged
   m_Icon: {fileID: 0}
